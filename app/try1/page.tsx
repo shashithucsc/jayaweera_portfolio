@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   title: 'Try1: Manual QA Testing with SauceDemo | Devindi Jayaweera',
   description:
     'Complete Beginner-to-Portfolio Guide: Manual QA Testing with SauceDemo — step-by-step handbook to complete a recruiter-ready Manual QA Portfolio project.',
+  // This page is deliberately unlinked, so keep it out of search results too.
+  robots: { index: false, follow: false },
 };
 
 const tocItems = [

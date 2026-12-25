@@ -1,31 +1,24 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const title = "Devindi Jayaweera | QA & Test Automation";
+const description =
+  "Final-year Computer Science and Technology undergraduate at Uva Wellassa University. Manual test design, REST API validation with Postman, and cross-browser UI automation with Playwright.";
+
 export const metadata: Metadata = {
-  title: "Devindi Jayaweera | QA & Software Testing Portfolio",
-  description:
-    "Portfolio of Devindi Jayaweera — Final-year Computer Science & Technology undergraduate at Uva Wellassa University specializing in Quality Assurance, Playwright & Postman Test Automation, and Full-Stack Web Development.",
+  title,
+  description,
   keywords: [
     "Devindi Jayaweera",
-    "QA Engineer",
-    "Quality Assurance",
-    "Software Testing",
+    "Software Quality Assurance",
+    "Test Automation",
+    "Manual Testing",
     "Playwright",
     "Postman",
-    "Manual Testing",
-    "Test Automation",
     "Uva Wellassa University",
-    "React.js",
-    "Django",
-    "Node.js",
   ],
   authors: [{ name: "Devindi Jayaweera" }],
-  openGraph: {
-    title: "Devindi Jayaweera | QA & Software Testing Portfolio",
-    description:
-      "Computer Science & Technology undergraduate specializing in QA, Test Automation (Playwright, Postman), and Full-Stack Development.",
-    type: "website",
-  },
+  openGraph: { title, description, type: "website" },
 };
 
 export default function RootLayout({
@@ -42,6 +35,9 @@ export default function RootLayout({
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap"
         />
+        <noscript>
+          <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
       </head>
       <body className="antialiased bg-ink text-cream">{children}</body>
     </html>

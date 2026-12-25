@@ -101,7 +101,7 @@ export default function LoadingAnimation() {
             </h1>
           </div>
           <p className="ld-sub mt-2 text-xs tracking-[0.35em] uppercase text-mauve">
-            Quality Assurance Engineer
+            QA &amp; Test Automation
           </p>
 
           <div className="mt-8 w-56 h-[2px] bg-ink-4 rounded-full overflow-hidden">

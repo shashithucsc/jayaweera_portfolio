@@ -1,12 +1,20 @@
+export type IllustrationName =
+  | 'ui-automation'
+  | 'api-testing'
+  | 'manual-qa'
+  | 'printsphere'
+  | 'lankatransit'
+  | 'course-feedback';
+
 interface ProjectIllustrationProps {
-  projectId: number;
+  name: IllustrationName;
 }
 
 /** Custom SVG illustrations tailored to each CV project. */
-export default function ProjectIllustration({ projectId }: ProjectIllustrationProps) {
-  switch (projectId) {
-    case 1:
-      // SauceDemo UI Automation Framework (Playwright Cross-Browser)
+export default function ProjectIllustration({ name }: ProjectIllustrationProps) {
+  switch (name) {
+    case 'ui-automation':
+      // E-Commerce UI Test Automation Framework (Playwright Cross-Browser)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
           <rect width="400" height="220" fill="#150c1a" />
@@ -44,11 +52,11 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
           <circle cx="72" cy="160" r="6" fill="#f472b6" />
           <rect x="88" y="156" width="120" height="8" rx="4" fill="#b8a2b6" fillOpacity="0.6" />
           <rect x="256" y="153" width="76" height="14" rx="7" fill="#f472b6" fillOpacity="0.2" />
-          <text x="294" y="163" textAnchor="middle" fill="#f472b6" fontSize="8" fontFamily="monospace">21 CI RUNS</text>
+          <text x="294" y="163" textAnchor="middle" fill="#f472b6" fontSize="8" fontFamily="monospace">HTML REPORT</text>
         </svg>
       );
 
-    case 2:
+    case 'api-testing':
       // Restful-Booker API Testing Suite (Postman & Request Chaining)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
@@ -71,7 +79,7 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
           <rect x="254" y="54" width="34" height="16" rx="6" fill="#fdba74" />
           <text x="271" y="65" textAnchor="middle" fill="#0d0710" fontSize="8" fontWeight="bold" fontFamily="monospace">PUT</text>
           <text x="294" y="65" fill="#fdf4f8" fontSize="9" fontFamily="monospace">/booking</text>
-          <text x="254" y="86" fill="#6ee7b7" fontSize="8" fontFamily="monospace">200 OK &lt; 300ms</text>
+          <text x="254" y="86" fill="#6ee7b7" fontSize="8" fontFamily="monospace">200 OK &lt; 3000ms</text>
 
           {/* Bottom Assertions Bar */}
           <rect x="28" y="124" width="344" height="68" rx="14" fill="#1f1326" stroke="#fbcfe8" strokeOpacity="0.15" />
@@ -87,8 +95,8 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
         </svg>
       );
 
-    case 3:
-      // SauceDemo Manual QA Portfolio (IEEE 829, RTM, Bug Reports)
+    case 'manual-qa':
+      // Web E-Commerce Manual QA Portfolio (IEEE 829, RTM, Bug Reports)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
           <rect width="400" height="220" fill="#150c1a" />
@@ -113,12 +121,12 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
           <rect x="268" y="42" width="98" height="136" rx="14" fill="#1f1326" stroke="#f472b6" strokeOpacity="0.35" />
           <circle cx="317" cy="86" r="24" fill="#150c1a" stroke="#f472b6" strokeWidth="3" />
           <text x="317" y="90" textAnchor="middle" fill="#fdf4f8" fontSize="11" fontWeight="bold" fontFamily="monospace">24 TC</text>
-          <text x="317" y="132" textAnchor="middle" fill="#6ee7b7" fontSize="9" fontFamily="monospace">10 Scenarios</text>
-          <text x="317" y="150" textAnchor="middle" fill="#f472b6" fontSize="9" fontFamily="monospace">7 Bugs</text>
+          <text x="317" y="132" textAnchor="middle" fill="#6ee7b7" fontSize="9" fontFamily="monospace">BVA + RTM</text>
+          <text x="317" y="150" textAnchor="middle" fill="#f472b6" fontSize="9" fontFamily="monospace">7 Defects</text>
         </svg>
       );
 
-    case 4:
+    case 'printsphere':
       // PrintSphere (3D T-Shirt Customization & E-Commerce)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
@@ -151,7 +159,7 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
         </svg>
       );
 
-    case 5:
+    case 'lankatransit':
       // LankaTransit (Bus Reservation & Management System)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
@@ -179,7 +187,7 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
         </svg>
       );
 
-    default:
+    case 'course-feedback':
       // Course Feedback System (CFS) (Django REST + React)
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full" fill="none" aria-hidden="true">
@@ -199,7 +207,7 @@ export default function ProjectIllustration({ projectId }: ProjectIllustrationPr
           <rect x="228" y="84" width="112" height="24" rx="7" fill="#150c1a" />
           <text x="284" y="99" textAnchor="middle" fill="#6ee7b7" fontSize="8" fontFamily="monospace">GET /degrees/</text>
           <rect x="228" y="116" width="112" height="24" rx="7" fill="#150c1a" />
-          <text x="284" y="131" textAnchor="middle" fill="#f472b6" fontSize="8" fontFamily="monospace">POST /feedback/</text>
+          <text x="284" y="131" textAnchor="middle" fill="#f472b6" fontSize="8" fontFamily="monospace">POST /degrees/</text>
           <rect x="228" y="148" width="112" height="24" rx="7" fill="#150c1a" />
           <text x="284" y="163" textAnchor="middle" fill="#c4b5fd" fontSize="8" fontFamily="monospace">MySQL Sync</text>
         </svg>

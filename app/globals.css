@@ -47,26 +47,15 @@ body {
   -webkit-backdrop-filter: blur(18px);
 }
 
-/* Outlined display text */
-.text-outline {
-  color: transparent;
-  -webkit-text-stroke: 1.5px #f472b6;
+/* Hero copy: one short fade on load */
+.hero-copy {
+  animation: fade-in 0.6s ease-out both;
 }
 
-.text-outline-soft {
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(251, 207, 232, 0.18);
-}
-
-/* Custom cursor (fine pointers only, toggled from JS) */
-html.custom-cursor,
-html.custom-cursor * {
-  cursor: none !important;
-}
-
-html.custom-cursor input,
-html.custom-cursor textarea {
-  cursor: text !important;
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
 }
 
 /* Scrollbar */
@@ -90,5 +79,9 @@ html.custom-cursor textarea {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .hero-copy {
+    animation: none;
   }
 }

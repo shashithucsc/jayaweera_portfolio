@@ -20,6 +20,8 @@ export const metadata: Metadata = {
   title: 'Try: API Testing with Postman | Devindi Jayaweera',
   description:
     'Complete Beginner-to-Portfolio Guide: API Testing with Postman — step-by-step handbook to build a GitHub-ready API Testing project.',
+  // This page is deliberately unlinked, so keep it out of search results too.
+  robots: { index: false, follow: false },
 };
 
 const tocItems = [
